@@ -1,2 +1,2 @@
-# Roomba-860-Serial-Port-Code-Applications-et-Utilisations
+# Roomba-Serial-Port-Code-Applications-ESP32
 Programme pour controler un roomba series 860 via le serial port.
